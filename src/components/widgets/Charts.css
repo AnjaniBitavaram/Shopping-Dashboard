@@ -1,0 +1,18 @@
+.profit-value h2 {
+  font-size: 32px;
+  margin-right: 12px;
+  display: inline-block;
+  color: var(--text-primary);
+}
+.profit-value {
+  margin-top: 8px;
+  display: flex;
+  align-items: baseline;
+}
+.profit-value .trend-up {
+  font-size: 13px;
+  font-weight: 500;
+}
+.chart-container {
+  margin-top: 16px;
+}
